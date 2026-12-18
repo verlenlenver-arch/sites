@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dce8f4">
+<title>Елена — маркетолог в ПРОШОП</title>
+<style>
+:root{color-scheme:light;--paper:#dce8f4;--card:#f5f9fe;--ink:#172a48;--line:#8399b3;--accent:#b13c26}
+*{box-sizing:border-box}
+body{margin:0;min-block-size:100svh;display:grid;place-items:center;padding:clamp(16px,5vw,64px);background:var(--paper);color:var(--ink);font-family:'Trebuchet MS','DejaVu Sans',sans-serif}
+main{width:min(100%,60rem);isolation:isolate;position:relative;overflow:hidden;min-block-size:clamp(25rem,61vh,38rem);display:grid;align-content:center;padding:clamp(30px,8vw,100px);background:var(--card);border:1px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+main::before{content:"";position:absolute;inset:12px;border:1px solid var(--line);pointer-events:none}
+.name{position:relative;z-index:1}
+h1{font:400 clamp(3.2rem,11vw,9.5rem)/.95 Georgia,'DejaVu Serif',serif;letter-spacing:-.07em;margin:0}
+p{font-size:clamp(.95rem,2.1vw,1.3rem);margin:1.55rem 0 0}
+p::before{content:"";display:inline-block;width:clamp(14px,3vw,32px);height:3px;margin-right:.65em;background:var(--accent);vertical-align:.28em}
+.mark{position:absolute;z-index:-1;right:-2%;bottom:-17%;width:48%;min-width:190px;height:auto;transform:rotate(-12deg);color:var(--accent)}
+@media(max-width:600px){main{align-content:start;padding-top:clamp(66px,18vw,108px);min-block-size:26rem}.mark{bottom:-12%;right:-2%;width:57%}}
+@media(prefers-reduced-motion:no-preference){.name{animation:appear .5s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<main>
+<div class="name">
+<h1>Елена</h1>
+<p>Маркетолог в ПРОШОП</p>
+</div>
+<svg class="mark" aria-hidden="true" focusable="false" viewBox="0 0 300 300" fill="none">
+<path d="M56 272V28h192M56 150h152M56 272h192" stroke="currentColor" stroke-width="14" opacity=".23"/>
+<path d="M56 272V28h192M56 150h152M56 272h192" stroke="currentColor" stroke-width="2"/>
+<path d="M30 28h26M56 2v26M30 272h26M248 28h24M248 272h24" stroke="currentColor" stroke-width="1"/>
+</svg>
+</main>
+</body>
+</html>
